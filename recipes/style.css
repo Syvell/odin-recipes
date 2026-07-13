@@ -1,0 +1,22 @@
+body {
+    background-color: antiquewhite;
+}
+
+img {
+    display: block;
+    width: 75%;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+#description, #ingredients, #steps {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+}
+
+.home {
+    background-color: brown;
+    color: white;
+    padding: 10px 30px
+}
